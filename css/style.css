@@ -33,7 +33,7 @@ img {
 /* ========== Welcome ========== */
 #Welcome {
     border: 1px solid var(--gold);
-    background-image: url("../alliances-invitation.png");
+    background-image: url("../images/alliances-invitation.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;

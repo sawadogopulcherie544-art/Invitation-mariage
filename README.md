@@ -1,6 +1,7 @@
 # Invitation de Mariage – Eurolie & Elvis
 
 Site web d'invitation en ligne pour la célébration du mariage d'**Eurolie & Elvis**, prévue le **Samedi 04 Décembre 2027** à Ouagadougou, Burkina Faso.
+![Aperçu de la carte](images/Capture%20d’écran%20(307).png)
 
 ## Aperçu
 
